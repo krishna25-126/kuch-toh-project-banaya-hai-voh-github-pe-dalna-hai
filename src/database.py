@@ -1,9 +1,10 @@
+import os
 import sqlite3
 import json
 from datetime import datetime
 from contextlib import contextmanager
 
-DB_PATH = "openclaw_agent.db"
+DB_PATH = os.getenv("OPENCLAW_DB_PATH", "openclaw_agent.db")
 
 
 @contextmanager

@@ -15,7 +15,7 @@ STATES = {
     "cancelled"   : "f3e4838f-af97-4ec1-95da-a713568267dd",
 }
 
-OUTPUT_DIR = "C:/Users/CEi/OneDrive/OpenClaw_Outputs"
+OUTPUT_DIR = os.getenv("OPENCLAW_OUTPUT_DIR", os.path.join(os.getcwd(), "outputs"))
 processed = set()
 
 

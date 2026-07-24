@@ -6,6 +6,7 @@ from src.plane_client import (
     update_status, create_subtask, get_comments
 )
 from src.ollama_client import call_ollama, analyze_complexity
+from src.database import init_db
 
 STATES = {
     "backlog"     : "0e11f672-a785-47dc-8fa4-008e88fa21fe",
@@ -15,7 +16,7 @@ STATES = {
     "cancelled"   : "f3e4838f-af97-4ec1-95da-a713568267dd",
 }
 
-OUTPUT_DIR = "C:/Users/CEi/OneDrive/OpenClaw_Outputs"
+OUTPUT_DIR = os.getenv("OPENCLAW_OUTPUT_DIR", os.path.join(os.getcwd(), "outputs"))
 processed = set()
 
 
@@ -280,4 +281,5 @@ async def run_agent(poll_interval=30):
 
 
 if __name__ == "__main__":
+    init_db()
     asyncio.run(run_agent())
