@@ -1,0 +1,301 @@
+task_number,title,description,judge_tier,model,complexity
+1,Fix typo in README,Correct a spelling mistake in the documentation,low,llama3.2:latest,low
+2,Update button color,Change the submit button from blue to green,low,llama3.2:latest,low
+3,Add favicon,Add a small icon to the browser tab,low,llama3.2:latest,low
+4,Fix broken link,Update an outdated URL in the footer,low,llama3.2:latest,low
+5,Add placeholder text,Add placeholder text to the search input field,low,llama3.2:latest,low
+6,Change page title,Update the HTML title tag for the homepage,low,llama3.2:latest,low
+7,Add copyright notice,Add a copyright footer to all pages,low,llama3.2:latest,low
+8,Fix font size,Change the heading font size from 24px to 28px,low,llama3.2:latest,medium
+9,Add loading spinner,Show a spinner while the page loads,low,llama3.2:latest,medium
+10,Update contact email,Replace old email with new one in contact page,low,llama3.2:latest,low
+11,Add tooltip,Show a tooltip on hover for the help icon,low,llama3.2:latest,medium
+12,Fix padding issue,Add 10px padding to the card component,low,llama3.2:latest,low
+13,Rename variable,Rename userId to user_id throughout the codebase,low,llama3.2:latest,medium
+14,Add 404 page,Create a simple not found page,low,llama3.2:latest,medium
+15,Fix console warning,Remove deprecated API call causing a warning,low,llama3.2:latest,low
+16,Update logo image,Replace old logo with new PNG file,low,llama3.2:latest,low
+17,Add alt text to images,Add accessibility alt text to all images,low,llama3.2:latest,medium
+18,Fix date format,Change date display from MM/DD to DD/MM,low,llama3.2:latest,low
+19,Add back button,Add a back navigation button to detail pages,low,llama3.2:latest,medium
+20,Fix mobile menu,The hamburger menu does not close after clicking,low,llama3.2:latest,medium
+21,Add dark mode support,Implement toggle between light and dark themes,low,llama3.2:latest,medium
+22,Build search functionality,Add search bar that filters a list of items,low,llama3.2:latest,medium
+23,Add pagination,Implement page navigation for long lists,low,llama3.2:latest,medium
+24,Create user profile page,"Display user info, avatar, and activity",low,llama3.2:latest,medium
+25,Add email notifications,Send email alerts when certain events occur,low,llama3.2:latest,medium
+26,Implement form validation,Validate all fields before form submission,low,llama3.2:latest,medium
+27,Add CSV export,Allow users to download table data as CSV,low,llama3.2:latest,medium
+28,Create dashboard charts,Add bar and line charts to the analytics page,low,llama3.2:latest,medium
+29,Add file upload,Allow users to upload images to their profile,low,llama3.2:latest,medium
+30,Implement sorting,Add column sorting to the data table,low,llama3.2:latest,medium
+31,Add password strength meter,Show visual indicator of password strength,low,llama3.2:latest,medium
+32,Create notification system,Show in-app notifications for user actions,low,llama3.2:latest,medium
+33,Add infinite scroll,Load more items as user scrolls down,low,llama3.2:latest,medium
+34,Implement drag and drop,Allow reordering of items by dragging,low,llama3.2:latest,medium
+35,Add multi-language support,Support English and Arabic languages,low,llama3.2:latest,medium
+36,Create settings page,Allow users to update preferences and account info,low,llama3.2:latest,medium
+37,Add social login,Allow login with Google and GitHub accounts,low,llama3.2:latest,medium
+38,Implement caching,Cache API responses to improve performance,low,llama3.2:latest,medium
+39,Add rate limiting,Limit API requests per user per minute,low,llama3.2:latest,medium
+40,Create REST API for products,CRUD endpoints for product management,low,llama3.2:latest,medium
+41,Build login system,"Full authentication with JWT, refresh tokens, and session management",low,llama3.2:latest,high
+42,Implement two-factor authentication,Add TOTP-based 2FA with backup codes,low,llama3.2:latest,high
+43,Build real-time chat,WebSocket-based messaging with rooms and history,low,llama3.2:latest,medium
+44,Create payment integration,Integrate Stripe for subscription billing,low,llama3.2:latest,medium
+45,Build recommendation engine,Suggest items based on user behavior and history,low,llama3.2:latest,high
+46,Implement full-text search,Elasticsearch-based search across all content,low,llama3.2:latest,medium
+47,Build CI/CD pipeline,Automated testing and deployment with GitHub Actions,low,llama3.2:latest,medium
+48,Create microservices architecture,Split monolith into independent services,low,llama3.2:latest,medium
+49,Implement data encryption,Encrypt sensitive fields at rest and in transit,low,llama3.2:latest,medium
+50,Build analytics platform,Track and visualize user events and funnels,low,llama3.2:latest,medium
+51,Create multi-tenant system,Support multiple organizations with data isolation,low,llama3.2:latest,high
+52,Build ML model serving,Deploy and serve machine learning models via API,low,llama3.2:latest,high
+53,Implement event sourcing,Store state changes as immutable event log,low,llama3.2:latest,medium
+54,Create GraphQL API,Full GraphQL schema with resolvers and subscriptions,low,llama3.2:latest,high
+55,Build video streaming,"HLS-based video upload, processing, and playback",low,llama3.2:latest,medium
+56,Implement OAuth server,Build authorization server for third-party apps,low,llama3.2:latest,high
+57,Create audit logging system,Track all user actions with tamper-proof logs,low,llama3.2:latest,medium
+58,Build distributed job queue,Background job processing with retries and priorities,low,llama3.2:latest,high
+59,Implement RBAC,Role-based access control with permissions inheritance,low,llama3.2:latest,medium
+60,Create data warehouse ETL,Extract transform load pipeline for reporting,low,llama3.2:latest,medium
+61,Optimize performance,Make the application faster,low,llama3.2:latest,medium
+62,Fix bugs,Resolve open issues in the backlog,low,llama3.2:latest,medium
+63,Improve UI,Make the interface look better,low,llama3.2:latest,medium
+64,Add tests,Increase test coverage,low,llama3.2:latest,medium
+65,Refactor code,Clean up and reorganize existing code,low,llama3.2:latest,medium
+66,Update dependencies,Upgrade all packages to latest versions,low,llama3.2:latest,medium
+67,Improve error handling,Better error messages and recovery,low,llama3.2:latest,medium
+68,Add logging,Log important events in the system,low,llama3.2:latest,medium
+69,Security audit,Review code for security vulnerabilities,low,llama3.2:latest,medium
+70,Database optimization,Improve query performance,low,llama3.2:latest,medium
+71,Mobile responsiveness,Make app work on mobile devices,low,llama3.2:latest,medium
+72,Code review,Review recent pull requests,low,llama3.2:latest,medium
+73,Write documentation,Document the codebase,low,llama3.2:latest,medium
+74,Setup monitoring,Track system health and errors,low,llama3.2:latest,medium
+75,Load testing,Test system under heavy traffic,low,llama3.2:latest,high
+76,API documentation,Document all API endpoints,low,llama3.2:latest,medium
+77,Data migration,Move data to new schema,low,llama3.2:latest,medium
+78,Performance monitoring,Add performance tracking,low,llama3.2:latest,medium
+79,Accessibility improvements,Make app usable for people with disabilities,low,llama3.2:latest,high
+80,Backup system,Implement data backup strategy,low,llama3.2:latest,medium
+81,Compose a song,Write lyrics and melody for a short song,low,llama3.2:latest,medium
+82,Plan a trip to Thailand,Create travel itinerary with flights and hotels,low,llama3.2:latest,medium
+83,Write a blog post,Write about recent tech trends,low,llama3.2:latest,medium
+84,Design a logo,Create a company logo concept,low,llama3.2:latest,medium
+85,Write unit tests,Cover all edge cases for the auth module,low,llama3.2:latest,medium
+86,Create onboarding flow,Guide new users through the app features,low,llama3.2:latest,medium
+87,Build admin panel,Dashboard for managing users and content,low,llama3.2:latest,medium
+88,Implement webhooks,Send HTTP callbacks for system events,low,llama3.2:latest,medium
+89,Create email templates,Design HTML emails for notifications,low,llama3.2:latest,medium
+90,Build reporting module,Generate PDF reports from data,low,llama3.2:latest,medium
+91,Add cookie consent,GDPR cookie consent banner,low,llama3.2:latest,medium
+92,Implement A/B testing,Test two versions of a feature,low,llama3.2:latest,medium
+93,Create style guide,Document design tokens and components,low,llama3.2:latest,medium
+94,Build onboarding wizard,Multi-step setup flow for new users,low,llama3.2:latest,medium
+95,Add keyboard shortcuts,Power user keyboard navigation,low,llama3.2:latest,medium
+96,Implement undo/redo,Allow users to undo recent actions,low,llama3.2:latest,medium
+97,Build plugin system,Allow third-party extensions,low,llama3.2:latest,medium
+98,Create API gateway,Centralized API routing and auth,low,llama3.2:latest,medium
+99,Implement SSO,Single sign-on with SAML and OIDC,low,llama3.2:latest,medium
+100,Build data export,Export all user data in multiple formats,low,llama3.2:latest,high
+1,Fix typo in README,Correct a spelling mistake in the documentation,medium,qwen3:8b,low
+2,Update button color,Change the submit button from blue to green,medium,qwen3:8b,low
+3,Add favicon,Add a small icon to the browser tab,medium,qwen3:8b,low
+4,Fix broken link,Update an outdated URL in the footer,medium,qwen3:8b,low
+5,Add placeholder text,Add placeholder text to the search input field,medium,qwen3:8b,low
+6,Change page title,Update the HTML title tag for the homepage,medium,qwen3:8b,low
+7,Add copyright notice,Add a copyright footer to all pages,medium,qwen3:8b,low
+8,Fix font size,Change the heading font size from 24px to 28px,medium,qwen3:8b,low
+9,Add loading spinner,Show a spinner while the page loads,medium,qwen3:8b,low
+10,Update contact email,Replace old email with new one in contact page,medium,qwen3:8b,low
+11,Add tooltip,Show a tooltip on hover for the help icon,medium,qwen3:8b,medium
+12,Fix padding issue,Add 10px padding to the card component,medium,qwen3:8b,low
+13,Rename variable,Rename userId to user_id throughout the codebase,medium,qwen3:8b,low
+14,Add 404 page,Create a simple not found page,medium,qwen3:8b,low
+15,Fix console warning,Remove deprecated API call causing a warning,medium,qwen3:8b,low
+16,Update logo image,Replace old logo with new PNG file,medium,qwen3:8b,low
+17,Add alt text to images,Add accessibility alt text to all images,medium,qwen3:8b,medium
+18,Fix date format,Change date display from MM/DD to DD/MM,medium,qwen3:8b,low
+19,Add back button,Add a back navigation button to detail pages,medium,qwen3:8b,medium
+20,Fix mobile menu,The hamburger menu does not close after clicking,medium,qwen3:8b,medium
+21,Add dark mode support,Implement toggle between light and dark themes,medium,qwen3:8b,medium
+22,Build search functionality,Add search bar that filters a list of items,medium,qwen3:8b,medium
+23,Add pagination,Implement page navigation for long lists,medium,qwen3:8b,medium
+24,Create user profile page,"Display user info, avatar, and activity",medium,qwen3:8b,medium
+25,Add email notifications,Send email alerts when certain events occur,medium,qwen3:8b,medium
+26,Implement form validation,Validate all fields before form submission,medium,qwen3:8b,medium
+27,Add CSV export,Allow users to download table data as CSV,medium,qwen3:8b,medium
+28,Create dashboard charts,Add bar and line charts to the analytics page,medium,qwen3:8b,medium
+29,Add file upload,Allow users to upload images to their profile,medium,qwen3:8b,medium
+30,Implement sorting,Add column sorting to the data table,medium,qwen3:8b,medium
+31,Add password strength meter,Show visual indicator of password strength,medium,qwen3:8b,medium
+32,Create notification system,Show in-app notifications for user actions,medium,qwen3:8b,medium
+33,Add infinite scroll,Load more items as user scrolls down,medium,qwen3:8b,medium
+34,Implement drag and drop,Allow reordering of items by dragging,medium,qwen3:8b,medium
+35,Add multi-language support,Support English and Arabic languages,medium,qwen3:8b,medium
+36,Create settings page,Allow users to update preferences and account info,medium,qwen3:8b,medium
+37,Add social login,Allow login with Google and GitHub accounts,medium,qwen3:8b,medium
+38,Implement caching,Cache API responses to improve performance,medium,qwen3:8b,medium
+39,Add rate limiting,Limit API requests per user per minute,medium,qwen3:8b,medium
+40,Create REST API for products,CRUD endpoints for product management,medium,qwen3:8b,medium
+41,Build login system,"Full authentication with JWT, refresh tokens, and session management",medium,qwen3:8b,high
+42,Implement two-factor authentication,Add TOTP-based 2FA with backup codes,medium,qwen3:8b,medium
+43,Build real-time chat,WebSocket-based messaging with rooms and history,medium,qwen3:8b,medium
+44,Create payment integration,Integrate Stripe for subscription billing,medium,qwen3:8b,medium
+45,Build recommendation engine,Suggest items based on user behavior and history,medium,qwen3:8b,medium
+46,Implement full-text search,Elasticsearch-based search across all content,medium,qwen3:8b,medium
+47,Build CI/CD pipeline,Automated testing and deployment with GitHub Actions,medium,qwen3:8b,medium
+48,Create microservices architecture,Split monolith into independent services,medium,qwen3:8b,medium
+49,Implement data encryption,Encrypt sensitive fields at rest and in transit,medium,qwen3:8b,medium
+50,Build analytics platform,Track and visualize user events and funnels,medium,qwen3:8b,medium
+51,Create multi-tenant system,Support multiple organizations with data isolation,medium,qwen3:8b,medium
+52,Build ML model serving,Deploy and serve machine learning models via API,medium,qwen3:8b,medium
+53,Implement event sourcing,Store state changes as immutable event log,medium,qwen3:8b,medium
+54,Create GraphQL API,Full GraphQL schema with resolvers and subscriptions,medium,qwen3:8b,medium
+55,Build video streaming,"HLS-based video upload, processing, and playback",medium,qwen3:8b,high
+56,Implement OAuth server,Build authorization server for third-party apps,medium,qwen3:8b,high
+57,Create audit logging system,Track all user actions with tamper-proof logs,medium,qwen3:8b,medium
+58,Build distributed job queue,Background job processing with retries and priorities,medium,qwen3:8b,high
+59,Implement RBAC,Role-based access control with permissions inheritance,medium,qwen3:8b,high
+60,Create data warehouse ETL,Extract transform load pipeline for reporting,medium,qwen3:8b,medium
+61,Optimize performance,Make the application faster,medium,qwen3:8b,medium
+62,Fix bugs,Resolve open issues in the backlog,medium,qwen3:8b,medium
+63,Improve UI,Make the interface look better,medium,qwen3:8b,medium
+64,Add tests,Increase test coverage,medium,qwen3:8b,medium
+65,Refactor code,Clean up and reorganize existing code,medium,qwen3:8b,medium
+66,Update dependencies,Upgrade all packages to latest versions,medium,qwen3:8b,medium
+67,Improve error handling,Better error messages and recovery,medium,qwen3:8b,medium
+68,Add logging,Log important events in the system,medium,qwen3:8b,medium
+69,Security audit,Review code for security vulnerabilities,medium,qwen3:8b,medium
+70,Database optimization,Improve query performance,medium,qwen3:8b,medium
+71,Mobile responsiveness,Make app work on mobile devices,medium,qwen3:8b,medium
+72,Code review,Review recent pull requests,medium,qwen3:8b,medium
+73,Write documentation,Document the codebase,medium,qwen3:8b,medium
+74,Setup monitoring,Track system health and errors,medium,qwen3:8b,medium
+75,Load testing,Test system under heavy traffic,medium,qwen3:8b,medium
+76,API documentation,Document all API endpoints,medium,qwen3:8b,medium
+77,Data migration,Move data to new schema,medium,qwen3:8b,medium
+78,Performance monitoring,Add performance tracking,medium,qwen3:8b,medium
+79,Accessibility improvements,Make app usable for people with disabilities,medium,qwen3:8b,medium
+80,Backup system,Implement data backup strategy,medium,qwen3:8b,medium
+81,Compose a song,Write lyrics and melody for a short song,medium,qwen3:8b,medium
+82,Plan a trip to Thailand,Create travel itinerary with flights and hotels,medium,qwen3:8b,medium
+83,Write a blog post,Write about recent tech trends,medium,qwen3:8b,medium
+84,Design a logo,Create a company logo concept,medium,qwen3:8b,medium
+85,Write unit tests,Cover all edge cases for the auth module,medium,qwen3:8b,medium
+86,Create onboarding flow,Guide new users through the app features,medium,qwen3:8b,medium
+87,Build admin panel,Dashboard for managing users and content,medium,qwen3:8b,medium
+88,Implement webhooks,Send HTTP callbacks for system events,medium,qwen3:8b,medium
+89,Create email templates,Design HTML emails for notifications,medium,qwen3:8b,medium
+90,Build reporting module,Generate PDF reports from data,medium,qwen3:8b,medium
+91,Add cookie consent,GDPR cookie consent banner,medium,qwen3:8b,medium
+92,Implement A/B testing,Test two versions of a feature,medium,qwen3:8b,medium
+93,Create style guide,Document design tokens and components,medium,qwen3:8b,medium
+94,Build onboarding wizard,Multi-step setup flow for new users,medium,qwen3:8b,medium
+95,Add keyboard shortcuts,Power user keyboard navigation,medium,qwen3:8b,medium
+96,Implement undo/redo,Allow users to undo recent actions,medium,qwen3:8b,medium
+97,Build plugin system,Allow third-party extensions,medium,qwen3:8b,medium
+98,Create API gateway,Centralized API routing and auth,medium,qwen3:8b,medium
+99,Implement SSO,Single sign-on with SAML and OIDC,medium,qwen3:8b,high
+100,Build data export,Export all user data in multiple formats,medium,qwen3:8b,medium
+1,Fix typo in README,Correct a spelling mistake in the documentation,high,gemma3:12b,low
+2,Update button color,Change the submit button from blue to green,high,gemma3:12b,low
+3,Add favicon,Add a small icon to the browser tab,high,gemma3:12b,low
+4,Fix broken link,Update an outdated URL in the footer,high,gemma3:12b,low
+5,Add placeholder text,Add placeholder text to the search input field,high,gemma3:12b,low
+6,Change page title,Update the HTML title tag for the homepage,high,gemma3:12b,low
+7,Add copyright notice,Add a copyright footer to all pages,high,gemma3:12b,low
+8,Fix font size,Change the heading font size from 24px to 28px,high,gemma3:12b,low
+9,Add loading spinner,Show a spinner while the page loads,high,gemma3:12b,low
+10,Update contact email,Replace old email with new one in contact page,high,gemma3:12b,low
+11,Add tooltip,Show a tooltip on hover for the help icon,high,gemma3:12b,low
+12,Fix padding issue,Add 10px padding to the card component,high,gemma3:12b,low
+13,Rename variable,Rename userId to user_id throughout the codebase,high,gemma3:12b,medium
+14,Add 404 page,Create a simple not found page,high,gemma3:12b,low
+15,Fix console warning,Remove deprecated API call causing a warning,high,gemma3:12b,low
+16,Update logo image,Replace old logo with new PNG file,high,gemma3:12b,low
+17,Add alt text to images,Add accessibility alt text to all images,high,gemma3:12b,medium
+18,Fix date format,Change date display from MM/DD to DD/MM,high,gemma3:12b,low
+19,Add back button,Add a back navigation button to detail pages,high,gemma3:12b,medium
+20,Fix mobile menu,The hamburger menu does not close after clicking,high,gemma3:12b,medium
+21,Add dark mode support,Implement toggle between light and dark themes,high,gemma3:12b,medium
+22,Build search functionality,Add search bar that filters a list of items,high,gemma3:12b,medium
+23,Add pagination,Implement page navigation for long lists,high,gemma3:12b,medium
+24,Create user profile page,"Display user info, avatar, and activity",high,gemma3:12b,medium
+25,Add email notifications,Send email alerts when certain events occur,high,gemma3:12b,medium
+26,Implement form validation,Validate all fields before form submission,high,gemma3:12b,medium
+27,Add CSV export,Allow users to download table data as CSV,high,gemma3:12b,medium
+28,Create dashboard charts,Add bar and line charts to the analytics page,high,gemma3:12b,medium
+29,Add file upload,Allow users to upload images to their profile,high,gemma3:12b,medium
+30,Implement sorting,Add column sorting to the data table,high,gemma3:12b,medium
+31,Add password strength meter,Show visual indicator of password strength,high,gemma3:12b,medium
+32,Create notification system,Show in-app notifications for user actions,high,gemma3:12b,medium
+33,Add infinite scroll,Load more items as user scrolls down,high,gemma3:12b,medium
+34,Implement drag and drop,Allow reordering of items by dragging,high,gemma3:12b,medium
+35,Add multi-language support,Support English and Arabic languages,high,gemma3:12b,medium
+36,Create settings page,Allow users to update preferences and account info,high,gemma3:12b,medium
+37,Add social login,Allow login with Google and GitHub accounts,high,gemma3:12b,medium
+38,Implement caching,Cache API responses to improve performance,high,gemma3:12b,medium
+39,Add rate limiting,Limit API requests per user per minute,high,gemma3:12b,medium
+40,Create REST API for products,CRUD endpoints for product management,high,gemma3:12b,medium
+41,Build login system,"Full authentication with JWT, refresh tokens, and session management",high,gemma3:12b,high
+42,Implement two-factor authentication,Add TOTP-based 2FA with backup codes,high,gemma3:12b,medium
+43,Build real-time chat,WebSocket-based messaging with rooms and history,high,gemma3:12b,high
+44,Create payment integration,Integrate Stripe for subscription billing,high,gemma3:12b,medium
+45,Build recommendation engine,Suggest items based on user behavior and history,high,gemma3:12b,high
+46,Implement full-text search,Elasticsearch-based search across all content,high,gemma3:12b,high
+47,Build CI/CD pipeline,Automated testing and deployment with GitHub Actions,high,gemma3:12b,medium
+48,Create microservices architecture,Split monolith into independent services,high,gemma3:12b,high
+49,Implement data encryption,Encrypt sensitive fields at rest and in transit,high,gemma3:12b,high
+50,Build analytics platform,Track and visualize user events and funnels,high,gemma3:12b,high
+51,Create multi-tenant system,Support multiple organizations with data isolation,high,gemma3:12b,high
+52,Build ML model serving,Deploy and serve machine learning models via API,high,gemma3:12b,medium
+53,Implement event sourcing,Store state changes as immutable event log,high,gemma3:12b,high
+54,Create GraphQL API,Full GraphQL schema with resolvers and subscriptions,high,gemma3:12b,high
+55,Build video streaming,"HLS-based video upload, processing, and playback",high,gemma3:12b,high
+56,Implement OAuth server,Build authorization server for third-party apps,high,gemma3:12b,high
+57,Create audit logging system,Track all user actions with tamper-proof logs,high,gemma3:12b,high
+58,Build distributed job queue,Background job processing with retries and priorities,high,gemma3:12b,high
+59,Implement RBAC,Role-based access control with permissions inheritance,high,gemma3:12b,high
+60,Create data warehouse ETL,Extract transform load pipeline for reporting,high,gemma3:12b,high
+61,Optimize performance,Make the application faster,high,gemma3:12b,high
+62,Fix bugs,Resolve open issues in the backlog,high,gemma3:12b,medium
+63,Improve UI,Make the interface look better,high,gemma3:12b,medium
+64,Add tests,Increase test coverage,high,gemma3:12b,medium
+65,Refactor code,Clean up and reorganize existing code,high,gemma3:12b,medium
+66,Update dependencies,Upgrade all packages to latest versions,high,gemma3:12b,medium
+67,Improve error handling,Better error messages and recovery,high,gemma3:12b,medium
+68,Add logging,Log important events in the system,high,gemma3:12b,medium
+69,Security audit,Review code for security vulnerabilities,high,gemma3:12b,medium
+70,Database optimization,Improve query performance,high,gemma3:12b,medium
+71,Mobile responsiveness,Make app work on mobile devices,high,gemma3:12b,medium
+72,Code review,Review recent pull requests,high,gemma3:12b,medium
+73,Write documentation,Document the codebase,high,gemma3:12b,high
+74,Setup monitoring,Track system health and errors,high,gemma3:12b,medium
+75,Load testing,Test system under heavy traffic,high,gemma3:12b,medium
+76,API documentation,Document all API endpoints,high,gemma3:12b,medium
+77,Data migration,Move data to new schema,high,gemma3:12b,medium
+78,Performance monitoring,Add performance tracking,high,gemma3:12b,medium
+79,Accessibility improvements,Make app usable for people with disabilities,high,gemma3:12b,high
+80,Backup system,Implement data backup strategy,high,gemma3:12b,medium
+81,Compose a song,Write lyrics and melody for a short song,high,gemma3:12b,medium
+82,Plan a trip to Thailand,Create travel itinerary with flights and hotels,high,gemma3:12b,medium
+83,Write a blog post,Write about recent tech trends,high,gemma3:12b,medium
+84,Design a logo,Create a company logo concept,high,gemma3:12b,medium
+85,Write unit tests,Cover all edge cases for the auth module,high,gemma3:12b,high
+86,Create onboarding flow,Guide new users through the app features,high,gemma3:12b,medium
+87,Build admin panel,Dashboard for managing users and content,high,gemma3:12b,medium
+88,Implement webhooks,Send HTTP callbacks for system events,high,gemma3:12b,medium
+89,Create email templates,Design HTML emails for notifications,high,gemma3:12b,medium
+90,Build reporting module,Generate PDF reports from data,high,gemma3:12b,medium
+91,Add cookie consent,GDPR cookie consent banner,high,gemma3:12b,medium
+92,Implement A/B testing,Test two versions of a feature,high,gemma3:12b,medium
+93,Create style guide,Document design tokens and components,high,gemma3:12b,medium
+94,Build onboarding wizard,Multi-step setup flow for new users,high,gemma3:12b,medium
+95,Add keyboard shortcuts,Power user keyboard navigation,high,gemma3:12b,medium
+96,Implement undo/redo,Allow users to undo recent actions,high,gemma3:12b,medium
+97,Build plugin system,Allow third-party extensions,high,gemma3:12b,high
+98,Create API gateway,Centralized API routing and auth,high,gemma3:12b,medium
+99,Implement SSO,Single sign-on with SAML and OIDC,high,gemma3:12b,high
+100,Build data export,Export all user data in multiple formats,high,gemma3:12b,medium

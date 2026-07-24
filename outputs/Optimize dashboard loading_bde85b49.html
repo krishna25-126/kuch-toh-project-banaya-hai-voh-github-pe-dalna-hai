@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimized Dashboard</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        #dashboard-container {
+            width: 80%;
+            margin: 40px auto;
+            background-color: #f2f2f2;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+        
+        /* Hide loading animation by default */
+        .loading-animation {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Container for dashboard content -->
+    <div id="dashboard-container">
+        <!-- Dashboard header with title and menu -->
+        <h1>Optimized Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Load dashboard content dynamically using JavaScript -->
+        <div id="dashboard-content"></div>
+    </div>
+    
+    <!-- Script to handle loading animation and dynamic content load -->
+    <script>
+        // Function to show/hide loading animation
+        function showLoadingAnimation() {
+            document.getElementById('loading-animation').style.display = 'block';
+        }
+        
+        function hideLoadingAnimation() {
+            document.getElementById('loading-animation').style.display = 'none';
+        }
+        
+        // Load dashboard content dynamically using JavaScript and DOM manipulation
+        showLoadingAnimation();
+        setTimeout(function() {
+            const dashboardContent = `
+                <h2>Welcome to the optimized dashboard!</h2>
+                <p>This is a sample dashboard with some dummy data.</p>
+            `;
+            document.getElementById('dashboard-content').innerHTML = dashboardContent;
+            hideLoadingAnimation();
+        }, 2000);
+    </script>
+    
+    <!-- Loading animation container -->
+    <div id="loading-animation" class="loading-animation">
+        <img src="loader.gif" alt="Loading...">
+    </div>
+</body>
+</html>

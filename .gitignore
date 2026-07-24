@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and generated artifacts
+*.db
+*.sqlite3
+*.sqlite
+*.log
+*.pyc
+*.pyo
+__pycache__/
+
+# Output and experiment artifacts that should stay local
+outputs/
+*.csv
+*.txt
+
+# Virtual environments
+.venv/
+venv/
